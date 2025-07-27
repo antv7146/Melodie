@@ -1,0 +1,6 @@
+{
+  "name": "Melodie",
+  "description": "A modern, responsive music streaming platform named Melodie, built with React and TailwindCSS. It features user authentication, music uploads, a persistent audio player, and a sleek dark-themed interface. State is managed globally with Zustand for a seamless user experience.",
+  "requestFramePermissions": [],
+  "prompt": ""
+}
